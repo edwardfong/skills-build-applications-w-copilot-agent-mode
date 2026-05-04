@@ -26,10 +26,9 @@ SECRET_KEY = 'django-insecure-%@b_2+dii7@4*_vmia-ejyzv6r1__f4a@3w1ad$z3%gnw1!t0r
 DEBUG = True
 
 
-# Allow all hosts for development
-ALLOWED_HOSTS = ['*']
-
 import os
+
+ALLOWED_HOSTS = ['localhost', '127.0.0.1']
 if os.environ.get('CODESPACE_NAME'):
     ALLOWED_HOSTS.append(f"{os.environ.get('CODESPACE_NAME')}-8000.app.github.dev")
 
